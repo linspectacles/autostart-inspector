@@ -6,7 +6,7 @@
 
 APPLET_ID = "linspectacles-autostart-inspector"
 APPLET_NAME = "Autostart Inspector"
-APPLET_VERSION = "0.0.5"
+APPLET_VERSION = "0.0.6"
 APPLET_AUTHOR = "brunonlinespace"
 APPLET_ORGANIZATION_NAME = "LinSpectacles"
 APPLET_ORGANIZATION_ID = "linspectacles"

@@ -4,7 +4,7 @@
 
 Autostart Inspector is a read-only inspector for Linux automatic-start and scheduled-launch configuration. It brings several distinct startup mechanisms into one inventory while keeping the mechanism and source of each entry visible.
 
-Current release: **0.0.5**
+Current release: **0.0.6**
 
 Repository: <https://github.com/linspectacles/autostart-inspector>
 
@@ -107,6 +107,7 @@ linspectacles_autostart_inspector/
 ├── README.md
 ├── standalone.py
 └── autostart_inspector/
+    ├── __init__.py
     ├── _support.py
     ├── applet.py
     ├── collector.py
